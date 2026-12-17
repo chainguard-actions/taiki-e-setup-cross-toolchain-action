@@ -18,6 +18,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.44.0 | [`v1.44.0`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/tree/v1.44.0) | [`926f9eb`](https://github.com/taiki-e/setup-cross-toolchain-action/commit/926f9eb3af2b3f41b71e29cebb5615c3114be767) | [`HARDENING.md`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/blob/v1.44.0/HARDENING.md) |
 | v1.44.1 | [`v1.44.1`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/tree/v1.44.1) | [`badc3f6`](https://github.com/taiki-e/setup-cross-toolchain-action/commit/badc3f6f9c8610857f621ec458a1507c54bf4484) | [`HARDENING.md`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/blob/v1.44.1/HARDENING.md) |
 | v1.45.0 | [`v1.45.0`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/tree/v1.45.0) | [`2c4f1f9`](https://github.com/taiki-e/setup-cross-toolchain-action/commit/2c4f1f98ffaee85d11b5409fb11d468fa847abf2) | [`HARDENING.md`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/blob/v1.45.0/HARDENING.md) |
+| v1.46.0 | [`v1.46.0`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/tree/v1.46.0) | [`77ca266`](https://github.com/taiki-e/setup-cross-toolchain-action/commit/77ca266da69cf2767c544971f5a6e38653d074a4) | [`HARDENING.md`](https://github.com/chainguard-actions/taiki-e-setup-cross-toolchain-action/blob/v1.46.0/HARDENING.md) |
 
 ## Privacy
 
